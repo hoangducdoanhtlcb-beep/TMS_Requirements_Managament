@@ -1,0 +1,38 @@
+name: Feature Request
+description: Đề xuất tính năng mới cho hệ thống TMS (liên kết NEED / FEAT)
+title: "[FEAT]: "
+labels: ["type:feature", "status:draft"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Tóm tắt tính năng
+      description: Mô tả ngắn gọn tính năng cần có.
+      placeholder: Ví dụ: Cho phép xuất báo cáo điểm danh theo lớp...
+    validations:
+      required: true
+  - type: input
+    id: need_ref
+    attributes:
+      label: Liên kết NEED / Mục tiêu
+      placeholder: Ví dụ: NEED-01
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Tiêu chí nghiệm thu (Acceptance Criteria)
+      placeholder: "- [ ] Điều kiện 1\n- [ ] Điều kiện 2"
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Mức ưu tiên
+      options:
+        - P0 (Critical)
+        - P1 (High)
+        - P2 (Medium)
+        - P3 (Low)
+    validations:
+      required: true
