@@ -1,0 +1,26 @@
+name: User Story
+description: Mô tả yêu cầu dưới góc nhìn người dùng (liên kết UC / Epic)
+title: "[STORY]: "
+labels: ["type:use-case", "status:draft"]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: User Story
+      placeholder: "As a [vai trò], I want [hành động], so that [giá trị mang lại]."
+    validations:
+      required: true
+  - type: input
+    id: uc_ref
+    attributes:
+      label: Liên kết UC / Epic
+      placeholder: "Ví dụ: UC-01 / #12"
+    validations:
+      required: true
+  - type: textarea
+    id: ac
+    attributes:
+      label: Acceptance Criteria (Given / When / Then)
+      placeholder: "- Given ...\n- When ...\n- Then ..."
+    validations:
+      required: true
