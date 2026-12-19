@@ -1,0 +1,37 @@
+name: Bug Report
+description: Báo cáo lỗi hệ thống hoặc sai lệch so với yêu cầu
+title: "[BUG]: "
+labels: ["type:bug", "status:draft"]
+body:
+  - type: input
+    id: env
+    attributes:
+      label: Môi trường / Phiên bản
+      placeholder: "Ví dụ: Staging, Chrome 131, API v1.2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước tái hiện
+      placeholder: "1. Đăng nhập...\n2. Vào màn hình...\n3. Bấm..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Kỳ vọng vs Thực tế
+      placeholder: "Kỳ vọng: ...\nThực tế: ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Mức độ nghiêm trọng
+      options:
+        - Blocker
+        - Major
+        - Minor
+        - Trivial
+    validations:
+      required: true
