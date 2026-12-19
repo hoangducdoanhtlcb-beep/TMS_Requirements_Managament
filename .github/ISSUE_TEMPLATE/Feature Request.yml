@@ -1,5 +1,5 @@
 name: Feature Request
-description: Đề xuất tính năng mới cho hệ thống TMS (liên kết NEED / FEAT)
+description: "Đề xuất tính năng mới cho hệ thống TMS (liên kết NEED / FEAT)"
 title: "[FEAT]: "
 labels: ["type:feature", "status:draft"]
 body:
@@ -7,15 +7,15 @@ body:
     id: summary
     attributes:
       label: Tóm tắt tính năng
-      description: Mô tả ngắn gọn tính năng cần có.
-      placeholder: Ví dụ: Cho phép xuất báo cáo điểm danh theo lớp...
+      description: "Mô tả ngắn gọn tính năng cần có."
+      placeholder: "Ví dụ: Cho phép xuất báo cáo điểm danh theo lớp..."
     validations:
       required: true
   - type: input
     id: need_ref
     attributes:
-      label: Liên kết NEED / Mục tiêu
-      placeholder: Ví dụ: NEED-01
+      label: "Liên kết NEED / Mục tiêu"
+      placeholder: "Ví dụ: NEED-01"
     validations:
       required: true
   - type: textarea
